@@ -16,6 +16,11 @@
       "name": "plugin-builder",
       "source": "./plugin-builder",
       "description": "Build local plugin scaffolds for Claude Code with Runlayer MCP integration"
+    },
+    {
+      "name": "ts-unused-exports",
+      "source": "./ts-unused-exports",
+      "description": "Find and safely remove unused TypeScript exports"
     }
   ]
 }

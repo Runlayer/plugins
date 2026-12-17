@@ -11,7 +11,12 @@
     {
       "name": "runlayer",
       "source": "cursor-plugin",
-      "description": "Simpler, safer way to run MCPs, Skills, and Agents. Discover what's running, enforce security policies in real time, protect secrets, and get full audit trails — all built for how developers actually work in Cursor."
+      "description": "Simpler, safer way to run MCPs, Skills, and Agents. Discover what's running, enforce security policies in real time, protect secrets, and get full audit trails \u2014 all built for how developers actually work in Cursor."
+    },
+    {
+      "name": "ts-unused-exports",
+      "source": "ts-unused-exports",
+      "description": "Find and safely remove unused TypeScript exports. Runs a zero-config analyzer, verifies each candidate against public API surface and dynamic usage, then re-checks with typecheck and tests."
     }
   ]
 }
